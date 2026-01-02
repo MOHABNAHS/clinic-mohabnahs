@@ -1,0 +1,123 @@
+/* بسم الله الرحمن الرحيم */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: Merriweather Sans, sans-serif;
+}
+
+
+
+/* header */
+header {
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    padding: 10px 100px;
+    align-items: center;
+    gap: 700px;
+    color: #666;
+    top: 0;
+    box-shadow: 1px 1px 5px rgba(128, 128, 128, 0.212);
+}
+
+.headerLogo {
+    width: auto;
+    height: 50px;
+    cursor: pointer;
+}
+
+.headerList {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.headerLists {
+    cursor: pointer;
+    transition: 200ms;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.headerLists:hover {
+    color: black;
+}
+
+.headerList2 a {
+    color: black;
+    cursor: default;
+}
+
+a {
+    text-decoration: none;
+    color: #666;
+    transition: 200ms;
+}
+
+a:hover {
+    color: black;
+}
+
+/* main */
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(173, 186, 255);
+    scroll-behavior: smooth;
+
+}
+
+.mainSection1 {
+    display: flex;
+    flex-direction: column;
+    gap: 550px;
+    margin-left: 400px;
+    margin-top: 200px;
+    margin-bottom: 600px;
+}
+
+.divs {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    scroll-margin-top: 200px;
+}
+
+.contents {
+    width: 800px;
+}
+
+.mainList {
+    z-index: 1;
+    position: fixed;
+    left: 0;
+    margin-top: 80px;
+    width: 250px;
+    height: 800px;
+    background-color: beige;
+    top: 0;
+    padding: 20px;
+    gap: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding-top: 60px;
+}
+
+.lists {
+    display: flex;
+    cursor: pointer;
+    width: 140px;
+    height: 40px;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+}

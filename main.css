@@ -1,0 +1,142 @@
+/* بسم الله الرحمن الرحيم */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: Merriweather Sans, sans-serif;
+}
+
+
+
+/* header */
+header {
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    padding: 10px 100px;
+    align-items: center;
+    gap: 700px;
+    color: #666;
+    top: 0;
+    box-shadow: 1px 1px 5px rgba(128, 128, 128, 0.212);
+}
+
+.headerLogo {
+    width: auto;
+    height: 50px;
+    cursor: pointer;
+}
+
+.headerList {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.headerLists {
+    cursor: pointer;
+    transition: 200ms;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.headerLists:hover {
+    color: black;
+}
+
+.headerList1 {
+    cursor: default;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+    color: #666;
+    transition: 200ms;
+}
+
+a:hover {
+    color: black;
+}
+
+/* main */
+main {
+    margin-top: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px 100px;
+    background-image: linear-gradient(to right, rgba(22, 22, 255, 0.822), rgb(200, 200, 255));
+}
+
+.mainSection1Div1 {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.mainSection1Div1Div1 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.mainSection2Div1Img {
+    width: auto;
+    height: 750px;
+}
+
+.mainSection1Div1Div1Title {
+    font-weight: 500;
+    color: white;
+    font-size: 50px;
+}
+
+.mainSection1Div1Div1Content {
+    width: 600px;
+    color: rgba(255, 255, 255, 0.562);
+    font-size: 18px;
+}
+
+.mainSection1Div1Div2 {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.mainSection1Div1Div2Btns {
+    width: 160px;
+    aspect-ratio: 14/4;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.mainSection1Div1Div2Btn2 {
+    border: 1px solid white;
+    transition: 200ms;
+}
+
+.mainSection1Div1Div2Btn2:hover {
+    background-color: white;
+    color: rgba(22, 22, 255, 0.589);
+}
+
+.mainSection1Div1Div2Btn1 {
+    border: none;
+    background-image: linear-gradient(80deg, rgba(0, 0, 255, 0.445), rgb(141, 143, 255));
+    transition: 200ms;
+}
+
+.mainSection1Div1Div2Btn1:hover {
+    transform: translateY(-2px);
+}
